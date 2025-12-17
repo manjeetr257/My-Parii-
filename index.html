@@ -1,0 +1,100 @@
+<!DOCTYPE html><html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>For Parii ❤️ — Manjeet</title>
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:Poppins,system-ui}
+    body{background:linear-gradient(135deg,#ffdde1,#ee9ca7);min-height:100vh;display:flex;align-items:center;justify-content:center}
+    .wrap{max-width:420px;width:92%;background:#fff;border-radius:22px;box-shadow:0 20px 40px rgba(0,0,0,.18);overflow:hidden}
+    .page{display:none;padding:28px 22px;text-align:center;animation:fade .6s ease}
+    .page.active{display:block}
+    h1{font-size:22px;color:#333;margin-bottom:10px}
+    h2{font-size:20px;color:#ff4d6d;margin-bottom:8px}
+    p{font-size:16px;color:#555;line-height:1.65;margin:10px 0}
+    .btn{margin-top:16px;background:linear-gradient(135deg,#ff758c,#ff7eb3);border:none;color:#fff;padding:12px 26px;border-radius:24px;font-size:15px;cursor:pointer}
+    .name{font-size:26px;color:#ff4d6d;font-weight:600;min-height:34px}
+    .nav{display:flex;gap:10px;justify-content:center;margin-top:16px}
+    .small{font-size:14px;color:#777}
+    iframe{width:100%;height:210px;border-radius:14px;border:0;margin-top:10px}
+    @keyframes fade{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+  </style>
+</head>
+<body>
+  <div class="wrap"><!-- Page 1 -->
+<div class="page active" id="p1">
+  <h1>I want to say something 💗</h1>
+  <p>Please read this slowly…</p>
+  <button class="btn" onclick="go(2)">Open</button>
+</div>
+
+<!-- Page 2 -->
+<div class="page" id="p2">
+  <div class="name" id="typing"></div>
+  <p>You don’t know this, but your presence already feels familiar to my heart.</p>
+  <div class="nav"><button class="btn" onclick="go(3)">Next</button></div>
+</div>
+
+<!-- Page 3 -->
+<div class="page" id="p3">
+  <h2>A small truth ✨</h2>
+  <p>Talking to you feels calm. No rush. No pretending. Just real.</p>
+  <div class="nav"><button class="btn" onclick="go(4)">Next</button></div>
+</div>
+
+<!-- Page 4 -->
+<div class="page" id="p4">
+  <h2>What I like about you</h2>
+  <p>Your smile. Your softness. And the way you listen.</p>
+  <div class="nav"><button class="btn" onclick="go(5)">Next</button></div>
+</div>
+
+<!-- Page 5 -->
+<div class="page" id="p5">
+  <h2>No pressure</h2>
+  <p>This isn’t a proposal. Just honesty, gently placed.</p>
+  <div class="nav"><button class="btn" onclick="go(6)">Next</button></div>
+</div>
+
+<!-- Page 6 -->
+<div class="page" id="p6">
+  <h2>Listen with your heart 🎶</h2>
+  <p style="color:#ff4d6d">Zara paas tu aa mere… ❤️</p>
+  <iframe src="https://www.youtube.com/embed/4adZ7AguVcw?autoplay=1&rel=0" allow="autoplay; encrypted-media" allowfullscreen></iframe>
+  <div class="nav"><button class="btn" onclick="go(7)">Next</button></div>
+</div>
+
+<!-- Page 7 -->
+<div class="page" id="p7">
+  <h2>If someday…</h2>
+  <p>If you ever feel low, I’d like to be someone you can talk to.</p>
+  <div class="nav"><button class="btn" onclick="go(8)">Next</button></div>
+</div>
+
+<!-- Page 8 -->
+<div class="page" id="p8">
+  <h2>One simple promise</h2>
+  <p>I respect your space, your pace, and your feelings.</p>
+  <div class="nav"><button class="btn" onclick="go(9)">Next</button></div>
+</div>
+
+<!-- Page 9 -->
+<div class="page" id="p9">
+  <h2>This moment</h2>
+  <p>If you’re smiling even a little right now, this page did its job.</p>
+  <div class="nav"><button class="btn" onclick="go(10)">Next</button></div>
+</div>
+
+<!-- Page 10 -->
+<div class="page" id="p10">
+  <h2>Just one question 💖</h2>
+  <p>Can we keep talking and see where this goes?</p>
+  <p class="small">— Manjeet</p>
+</div>
+
+  </div>  <script>
+    const text="Parii ❤️";let i=0;
+    function type(){if(i<text.length){document.getElementById('typing').innerHTML+=text.charAt(i++);setTimeout(type,160)}}
+    function go(n){document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));document.getElementById('p'+n).classList.add('active');if(n===2){document.getElementById('typing').innerHTML='';i=0;type();}}
+  </script></body>
+</html>
